@@ -1,0 +1,121 @@
+Student_ID,Name,Age,Gender,City,Course,Attendance_Percent,Study_Hours_Per_Day,Assignment_Score,Exam_Score,Internet_Access,Average_Score,Performance
+S001,Student_001,17.0,Female,Mumbai,Arts,74.7,5.1,82.4,50.8,Yes,66.6,Good
+S002,Student_002,20.0,Male,Thane,Arts,75.5,3.8,70.9,63.6,Yes,67.25,Good
+S003,Student_003,18.0,Female,Thane,Computer Science,60.5,3.9,87.8,62.2,Yes,75.0,Good
+S004,Student_004,20.0,Female,Nashik,Arts,80.4,3.9,61.3,82.2,Yes,71.75,Good
+S005,Student_005,17.0,Female,Nashik,Computer Science,71.4,2.2,75.1,73.6,Yes,74.35,Good
+S006,Student_006,19.0,Female,Nagpur,Science,82.3,3.3,100.0,43.4,No,71.7,Good
+S007,Student_007,19.0,Female,Mumbai,Commerce,73.2,3.3,77.7,77.7,Yes,77.7,Good
+S008,Student_008,20.0,Female,Thane,Commerce,81.1,4.1,92.2,61.3,Yes,76.75,Good
+S009,Student_009,20.0,Male,Pune,Computer Science,64.4,5.0,76.1,89.1,No,82.6,Excellent
+S010,Student_010,22.0,Male,Mumbai,Arts,67.3,1.9,75.35,60.6,Yes,67.975,Good
+S011,Student_011,26.125,Male,Nashik,Commerce,100.0,3.3,74.3,60.5,Yes,67.4,Good
+S012,Student_012,22.0,Male,Nagpur,Science,69.1,5.7,73.0,78.1,No,75.55,Good
+S013,Student_013,20.0,Female,Thane,Commerce,71.0,2.4,65.6,81.4,No,73.5,Good
+S014,Student_014,18.0,Male,Thane,Commerce,100.0,2.3,80.2,76.7,Yes,78.45,Good
+S015,Student_015,18.0,Male,Thane,Arts,100.0,3.6,64.8,44.7,Yes,54.75,Needs Improvement
+S016,Student_016,19.0,Male,Thane,Computer Science,70.3,4.8,83.0,78.1,Yes,80.55,Excellent
+S017,Student_017,21.0,Male,Nashik,Science,78.3,3.5,88.0,54.5,Yes,71.25,Good
+S018,Student_018,18.0,Female,Mumbai,Science,85.4,5.5,79.4,73.5,Yes,76.45,Good
+S019,Student_019,20.0,Female,Nagpur,Commerce,99.3,4.8,71.6,48.6,Yes,60.099999999999994,Good
+S020,Student_020,20.0,Female,Nashik,Commerce,72.1,4.8,80.4,76.7,Yes,78.55000000000001,Good
+S021,Student_021,23.0,Female,Nashik,Computer Science,79.5,4.3,71.3,57.9,Yes,64.6,Good
+S022,Student_022,21.0,Male,Pune,Computer Science,89.8,7.0,86.2,50.8,Yes,68.5,Good
+S023,Student_023,19.0,Female,Mumbai,Arts,86.3,3.2,53.0,80.7,Yes,66.85,Good
+S024,Student_024,18.0,Male,Nagpur,Computer Science,78.2,0.5,71.0,73.6,Yes,72.3,Good
+S025,Student_025,22.0,Male,Thane,Computer Science,80.7,5.9,51.1,60.8,No,55.95,Needs Improvement
+S026,Student_026,19.0,Male,Thane,Computer Science,108.38749999999999,2.8,57.1,91.8,Yes,74.45,Good
+S027,Student_027,18.0,Female,Nashik,Computer Science,79.6,3.7,91.4,67.30000000000001,Yes,79.35000000000001,Good
+S028,Student_028,23.0,Male,Nagpur,Arts,79.3,5.5,85.7,70.5,Yes,78.1,Good
+S029,Student_029,20.0,Male,Nashik,Arts,84.3,1.1,66.4,74.0,Yes,70.2,Good
+S030,Student_030,17.0,Female,Nashik,Computer Science,76.4,1.6,57.0,60.7,Yes,58.85,Needs Improvement
+S031,Student_031,20.0,Male,Nashik,Science,86.7,1.1,41.2,77.1,Yes,59.15,Needs Improvement
+S032,Student_032,20.0,Female,Pune,Computer Science,92.1,2.3,68.5,62.0,Yes,65.25,Good
+S033,Student_033,23.0,Male,Mumbai,Commerce,82.3,4.2,100.0,63.8,Yes,81.9,Excellent
+S034,Student_034,21.0,Male,Nashik,Science,85.5,4.3,80.2,90.4,No,85.30000000000001,Excellent
+S035,Student_035,18.0,Male,Nagpur,Science,82.5,3.9,68.3,54.4,Yes,61.349999999999994,Good
+S036,Student_036,18.0,Female,Mumbai,Arts,82.0,1.4,80.6,33.8,Yes,57.199999999999996,Needs Improvement
+S037,Student_037,21.0,Male,Nagpur,Computer Science,74.8,0.0,56.3,94.2,Yes,75.25,Good
+S038,Student_038,17.0,Male,Nagpur,Computer Science,85.2,3.6,71.4,100.0,Yes,85.7,Excellent
+S039,Student_039,19.0,Male,Pune,Commerce,81.0,2.8,76.2,63.9,Yes,70.05,Good
+S040,Student_040,17.0,Female,Thane,Commerce,100.0,4.2,74.0,40.9,Yes,57.45,Needs Improvement
+S041,Student_041,17.0,Female,Mumbai,Arts,97.7,4.6,84.5,65.3,Yes,74.9,Good
+S042,Student_042,23.0,Female,Thane,Arts,85.9,3.7,79.1,65.7,No,72.4,Good
+S043,Student_043,17.0,Male,Thane,Commerce,74.4,4.6,83.0,67.2,Yes,75.1,Good
+S044,Student_044,17.0,Other,Pune,Arts,70.9,3.8,66.7,53.3,Yes,60.0,Good
+S045,Student_045,20.0,Female,Mumbai,Commerce,93.9,4.3,85.8,78.7,Yes,82.25,Excellent
+S046,Student_046,18.0,Female,Nagpur,Science,84.6,2.4,94.5,77.9,No,86.2,Excellent
+S047,Student_047,22.0,Male,Nashik,Commerce,86.8,3.2,63.4,47.6,Yes,55.5,Needs Improvement
+S048,Student_048,17.0,Male,Nagpur,Computer Science,64.6,3.8,64.3,80.5,Yes,72.4,Good
+S049,Student_049,18.0,Male,Thane,Arts,91.3,7.0375,91.0,100.0,No,95.5,Excellent
+S050,Student_050,17.0,Female,Thane,Computer Science,86.5,3.6,72.7,72.6,No,72.65,Good
+S051,Student_051,21.0,Male,Thane,Computer Science,70.9,4.3,91.8,64.9,Yes,78.35,Good
+S052,Student_052,21.0,Male,Mumbai,Computer Science,77.3,3.1,69.7,67.9,Yes,68.80000000000001,Good
+S053,Student_053,20.0,Male,Pune,Commerce,84.6,3.3,92.5,79.2,Yes,85.85,Excellent
+S054,Student_054,18.0,Female,Nashik,Computer Science,82.5,4.7,76.6,44.0,No,60.3,Good
+S055,Student_055,17.0,Male,Nashik,Computer Science,79.1,0.5,78.1,72.5,Yes,75.3,Good
+S056,Student_056,20.0,Female,Mumbai,Science,81.0,1.6,93.8,64.1,Yes,78.94999999999999,Good
+S057,Student_057,18.0,Female,Thane,Arts,79.5,1.3,70.7,97.7,Yes,84.2,Excellent
+S058,Student_058,21.0,Female,Mumbai,Computer Science,83.5,0.0,63.7,67.4,Yes,65.55000000000001,Good
+S059,Student_059,21.0,Male,Thane,Commerce,96.7,2.5,69.6,95.0,Yes,82.3,Excellent
+S060,Student_060,22.0,Female,Thane,Science,56.3,4.6,80.4,53.4,Yes,66.9,Good
+S061,Student_061,20.0,Female,Nagpur,Arts,79.6,3.1,75.35,78.8,Yes,77.07499999999999,Good
+S062,Student_062,17.0,Female,Thane,Science,83.8,3.8,82.6,74.8,No,78.69999999999999,Good
+S063,Student_063,18.0,Male,Pune,Arts,85.0,5.1,68.5,57.0,No,62.75,Good
+S064,Student_064,22.0,Male,Nagpur,Science,78.3,5.5,88.8,72.7,Yes,80.75,Excellent
+S065,Student_065,20.0,Male,Nashik,Commerce,64.4,3.4,46.3,88.2,Yes,67.25,Good
+S066,Student_066,21.0,Female,Pune,Computer Science,85.3,5.5,65.6,65.1,Yes,65.35,Good
+S067,Student_067,20.0,Male,Nagpur,Arts,99.3,3.6,54.8,44.6,Yes,49.7,Needs Improvement
+S068,Student_068,18.0,Male,Pune,Computer Science,66.7,2.2,65.1,69.7,Yes,67.4,Good
+S069,Student_069,23.0,Male,Mumbai,Computer Science,90.6,2.6,78.0,56.5,No,67.25,Good
+S070,Student_070,22.0,Female,Nashik,Science,78.7,1.3,72.8,64.9,Yes,68.85,Good
+S071,Student_071,23.0,Male,Thane,Computer Science,81.4,2.2,72.0,68.8,Yes,70.4,Good
+S072,Student_072,22.0,Female,Mumbai,Science,71.5,3.0,73.1,44.4,No,58.75,Needs Improvement
+S073,Student_073,19.0,Female,Nashik,Arts,78.7,4.7,77.4,67.30000000000001,Yes,72.35000000000001,Good
+S074,Student_074,18.0,Male,Mumbai,Computer Science,95.0,6.1,107.2,77.2,Yes,92.2,Excellent
+S075,Student_075,18.0,Female,Thane,Commerce,87.8,1.4,83.5,62.2,Yes,72.85,Good
+S076,Student_076,23.0,Male,Nashik,Computer Science,99.3,4.1,83.0,31.5,Yes,57.25,Needs Improvement
+S077,Student_077,20.0,Female,Pune,Science,93.8,1.9,79.6,81.8,Yes,80.69999999999999,Excellent
+S078,Student_078,20.0,Female,Pune,Arts,82.3,4.2,81.7,74.1,Yes,77.9,Good
+S079,Student_079,23.0,Female,Nashik,Computer Science,99.4,3.3,78.6,59.3,No,68.94999999999999,Good
+S080,Student_080,21.0,Male,Thane,Commerce,86.4,0.8,99.4,50.2,Yes,74.80000000000001,Good
+S081,Student_081,23.0,Female,Nagpur,Arts,90.3,4.9,74.0,82.5,Yes,78.25,Good
+S082,Student_082,23.0,Female,Nashik,Commerce,79.0,2.6,71.3,75.2,Yes,73.25,Good
+S083,Student_083,17.0,Female,Mumbai,Computer Science,82.7,2.7,66.0,100.0,Yes,83.0,Excellent
+S084,Student_084,19.0,Female,Nagpur,Commerce,75.0,1.9,62.6,76.3,Yes,69.45,Good
+S085,Student_085,22.0,Male,Thane,Science,91.9,2.5,60.1,75.8,Yes,67.95,Good
+S086,Student_086,22.0,Male,Thane,Science,70.2,4.1,64.3,67.5,Yes,65.9,Good
+S087,Student_087,18.0,Male,Mumbai,Commerce,89.8,3.2,74.2,82.3,Yes,78.25,Good
+S088,Student_088,19.0,Female,Pune,Arts,80.1,4.0,79.0,79.4,No,79.2,Good
+S089,Student_089,20.0,Female,Thane,Science,93.7,4.0,75.6,88.8,Yes,82.19999999999999,Excellent
+S090,Student_090,22.0,Male,Nagpur,Commerce,89.5,5.5,65.8,62.2,Yes,64.0,Good
+S091,Student_091,17.0,Female,Nashik,Arts,100.0,3.0,85.8,63.5,Yes,74.65,Good
+S092,Student_092,20.0,Female,Nagpur,Arts,89.3,1.3,83.9,62.8,No,73.35,Good
+S093,Student_093,19.0,Male,Nagpur,Commerce,66.3,5.1,73.1,81.9,Yes,77.5,Good
+S094,Student_094,18.0,Female,Pune,Computer Science,81.3,3.0,67.2,92.5,Yes,79.85,Good
+S095,Student_095,20.0,Male,Nagpur,Science,70.3,5.2,81.6,63.1,Yes,72.35,Good
+S096,Student_096,19.0,Female,Pune,Science,76.8,4.1,77.3,63.6,Yes,70.45,Good
+S097,Student_097,21.0,Male,Pune,Computer Science,97.1,3.3,57.6,30.362499999999997,Yes,43.98125,Needs Improvement
+S098,Student_098,19.0,Female,Thane,Science,88.4,4.0,74.2,66.3,Yes,70.25,Good
+S099,Student_099,22.0,Female,Thane,Arts,75.0,6.4,78.1,84.3,Yes,81.19999999999999,Excellent
+S100,Student_100,17.0,Female,Mumbai,Computer Science,71.9,3.6,64.2,36.2,Yes,50.2,Needs Improvement
+S101,Student_101,23.0,Male,Nagpur,Science,82.3,3.6,77.3,57.6,No,67.45,Good
+S102,Student_102,17.0,Female,Mumbai,Computer Science,69.8,3.7,57.5,58.3,Yes,57.9,Needs Improvement
+S103,Student_103,22.0,Male,Nagpur,Science,75.3,5.1,91.0,35.2,Yes,63.1,Good
+S104,Student_104,19.0,Male,Thane,Commerce,85.1,2.2,90.0,55.5,Yes,72.75,Good
+S105,Student_105,19.0,Female,Thane,Computer Science,93.6,4.0,72.0,56.3,Yes,64.15,Good
+S106,Student_106,17.0,Male,Thane,Arts,88.1,3.5,79.4,67.0,Yes,73.2,Good
+S107,Student_107,21.0,Female,Thane,Computer Science,59.1,4.0,46.1,86.7,Yes,66.4,Good
+S108,Student_108,18.0,Female,Thane,Science,85.0,2.2,61.1,66.3,No,63.7,Good
+S109,Student_109,21.0,Male,Nashik,Computer Science,82.7,1.1,71.5,67.30000000000001,No,69.4,Good
+S110,Student_110,22.0,Female,Thane,Arts,86.1,0.4,62.1,69.1,No,65.6,Good
+S111,Student_111,22.0,Male,Pune,Science,82.3,1.8,83.6,85.7,No,84.65,Excellent
+S112,Student_112,21.0,Female,Thane,Arts,61.4,2.8,99.0,55.4,No,77.2,Good
+S113,Student_113,19.0,Male,Nashik,Commerce,76.1,3.1,60.9,56.3,Yes,58.599999999999994,Needs Improvement
+S114,Student_114,22.0,Female,Nashik,Commerce,87.9,6.4,65.0,78.4,Yes,71.7,Good
+S115,Student_115,22.0,Male,Nashik,Science,66.2,5.2,77.8,66.7,Yes,72.25,Good
+S116,Student_116,19.0,Male,Nashik,Arts,96.8,2.1,75.35,79.7,Yes,77.525,Good
+S117,Student_117,17.0,Male,Mumbai,Arts,85.7,4.0,60.3,69.8,Yes,65.05,Good
+S118,Student_118,23.0,Other,Mumbai,Computer Science,90.5,2.9,78.0,80.5,Yes,79.25,Good
+S119,Student_119,18.0,Female,Pune,Science,76.3,3.1,96.9,54.5,Yes,75.7,Good
+S120,Student_120,21.0,Female,Mumbai,Computer Science,90.1,3.8,55.2,69.8,Yes,62.5,Good
